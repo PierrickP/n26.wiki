@@ -1,5 +1,3 @@
-# Sniffing Android app traffic
-
 Since december 2016, N26 add [Certificate Pinning](https://www.owasp.org/index.php/Certificate_and_Public_Key_Pinning) on their mobile app.
 
 A classic MITM with ssl proxying is not enough.
